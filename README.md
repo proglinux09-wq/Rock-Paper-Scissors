@@ -1,30 +1,43 @@
-# 🪨 📄 ✂️ Pierre - Feuille - Ciseaux (Rock Paper Scissors)
+# Pierre – Feuille – Ciseaux
 
-Ce projet est une implémentation en JavaScript du jeu classique **Pierre-Feuille-Ciseaux**, exécuté dans la console du navigateur. Il a été réalisé dans le cadre du parcours **The Odin Project** (Foundations).
+Un petit jeu de Pierre-Feuille-Ciseaux (Rock, Paper, Scissors) joué contre l'ordinateur, directement dans le navigateur.
 
-## 📝 Description
+Projet réalisé dans le cadre du parcours **Foundations** de [The Odin Project](https://www.theodinproject.com/).
 
-Le jeu oppose un joueur humain à l'ordinateur. Une partie complète se déroule en **5 manches** :
-1. Le joueur saisit son choix (`rock`, `paper` ou `scissors`) via une boîte de dialogue (`prompt`).
-2. L'ordinateur génère un choix aléatoire.
-3. Le score est mis à jour après chaque manche.
-4. Le résultat final et le vainqueur de la partie sont affichés à la fin des 5 tours.
+## Aperçu en ligne
 
-## 🚀 Fonctionnalités
+Lien du jeu : _à ajouter après la publication sur GitHub Pages_
 
-- **Choix aléatoire** : Génération du coup de l'ordinateur avec `Math.random()`.
-- **Insensibilité à la casse** : Prise en compte de la saisie quelle que soit la casse (ex. `rock`, `ROCK`, `RocK`).
-- **Suivi des scores** : Comtage automatique des points de l'humain et de l'ordinateur.
-- **Partie en 5 manches** : Gestion complète du déroulement de la partie via la fonction `playGame()`.
+## Comment jouer
 
-## 🛠️ Technologies utilisées
+1. Clique sur un des trois boutons : **Rock**, **Paper** ou **Scissors**.
+2. L'ordinateur choisit au hasard de son côté.
+3. Le résultat de la manche s'affiche, et le score est mis à jour.
+4. Le premier qui atteint **5 points** gagne la partie.
 
-- **HTML5** : Structure minimale pour charger le script.
-- **JavaScript (ES6+)** : Logique du jeu et interactions.
-- **Git & GitHub** : Gestion de version et hébergement du code.
+## Règles
 
-## 💻 Comment exécuter le projet
+- Rock bat Scissors.
+- Scissors bat Paper.
+- Paper bat Rock.
+- En cas d'égalité, personne ne marque de point.
 
-1. Clonez ce dépôt sur votre machine :
-   ```bash
-   git clone [https://github.com/proglinux09-wq/Rock-Paper-Scissors.git](https://github.com/proglinux09-wq/Rock-Paper-Scissors.git)
+## Fonctionnalités
+
+- Boutons pour choisir (plus de saisie dans la console)
+- Affichage du résultat de chaque manche dans la page
+- Score en cours mis à jour à chaque manche
+- Annonce du gagnant à 5 points
+- Les clics sont ignorés une fois la partie terminée
+
+## Technologies
+
+- HTML
+- JavaScript (sans framework)
+
+## Ce que j'ai appris
+
+- Manipuler le DOM : créer des éléments, les placer dans la page, changer leur texte
+- Réagir aux clics avec des écouteurs d'événements
+- Comprendre quand chaque ligne de code s'exécute
+- Travailler avec des branches Git (`rps-ui`) pour ne pas casser la version qui marche
